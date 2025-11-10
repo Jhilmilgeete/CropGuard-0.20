@@ -1,0 +1,63 @@
+{
+  "disease_names": {
+    "Fungal diseases": "फफूंदी जनित रोग",
+    "Blight": "झुलसा रोग",
+    "Powdery mildew": "पाउडरी फफूंदी",
+    "Low": "कम",
+    "Medium": "मध्यम",
+    "High": "उच्च"
+  },
+  "text": {
+    "High humidity detected: prefer systemic fungicides and improve ventilation": "उच्च आर्द्रता पाई गई: सिस्टमिक फफूंदनाशकों का उपयोग करें और वेंटिलेशन सुधारें",
+    "Recent rain: schedule protective sprays before next wet spell": "हाल की बारिश: अगली बरसात से पहले सुरक्षात्मक स्प्रे करें",
+    "Warm conditions: monitor for rapid disease progression": "गर्म परिस्थितियाँ: रोग की तेज प्रगति पर निगरानी रखें",
+    "Ensure good airflow and avoid overhead irrigation": "अच्छा वायु प्रवाह सुनिश्चित करें और ऊपर से सिंचाई से बचें",
+    "Apply protective fungicides preventively and rotate modes": "सुरक्षात्मक फफूंदनाशकों का समय पर उपयोग करें और मोड बदलते रहें",
+    "Scout frequently and remove infected leaves early": "बार-बार निरीक्षण करें और संक्रमित पत्तियों को जल्द हटाएँ",
+    "Apply recommended blight fungicides before heavy rains": "भारी बारिश से पहले सुझाए गए झुलसा-रोधी फफूंदनाशक लगाएँ",
+    "Avoid excessive nitrogen, improve airflow": "अत्यधिक नाइट्रोजन से बचें, वायु प्रवाह सुधारें",
+    "Use sulfur or potassium bicarbonate preventively": "सावधानी के तौर पर गंधक या पोटेशियम बाइकार्बोनेट का उपयोग करें",
+    "Use copper formulations, mancozeb, chlorothalonil, azoxystrobin per label": "लेबल के अनुसार कॉपर, मैंकोजेब, क्लोरोथैलोनिल, एज़ॉक्सीस्ट्रोबिन का उपयोग करें",
+    "Rotate fungicide FRAC groups to prevent resistance": "प्रतिरोध रोकने हेतु फफूंदनाशक FRAC समूहों का परिवर्तन करें",
+    "Follow PHI and safety intervals as per Indian regulations": "भारतीय नियमों के अनुसार PHI व सुरक्षा अंतराल का पालन करें"
+  },
+  "ui": {
+    "status": "स्थिति",
+    "ok": "ठीक",
+    "location": "स्थान",
+    "temperature": "तापमान",
+    "humidity": "आर्द्रता",
+    "rainfall": "वर्षा",
+    "wind_speed": "पवन गति",
+    "conditions": "मौसम"
+  },
+  "weather": {
+    "clear": "साफ",
+    "cloudy": "बादलछाया",
+    "partly cloudy": "आंशिक बादल",
+    "overcast": "घनाछन्न",
+    "rain": "बारिश",
+    "light rain": "हल्की बारिश",
+    "heavy rain": "भारी बारिश",
+    "drizzle": "फुहार",
+    "thunderstorm": "तूफान",
+    "snow": "बर्फबारी",
+    "fog": "कोहरा",
+    "mist": "धुंध",
+    "haze": "धुंधली हवा",
+    "sunny": "धूप",
+    "hot": "गर्म",
+    "cold": "ठंड",
+    "windy": "हवादार",
+    "calm": "शांत",
+    "humid": "नम",
+    "dry": "सूखा",
+    "temperature_c": "तापमान °C",
+    "humidity_percent": "आर्द्रता %",
+    "rainfall_mm": "वर्षा मिमी",
+    "wind_speed_kmph": "हवा की गति किमी/घंटा",
+    "pressure": "दबाव",
+    "visibility": "दृश्यता",
+    "uv_index": "यूवी इंडेक्स"
+  }
+}

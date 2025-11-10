@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Recommendation History</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Your Recommendation History</h1>
+        <p class="lead">Track and compare your past crop recommendations</p>
+      </header>
+
+      <section class="card">
+        <table class="feature-table">
+          <thead>
+            <tr>
+              <th>Date & Time</th>
+              <th>Recommended Crop</th>
+            </tr>
+          </thead>
+          <tbody>
+            {% for r in rows %}
+              <tr>
+                <td>{{ r['created_at'] }}</td>
+                <td><strong>{{ r['predicted_crop'] }}</strong></td>
+              </tr>
+            {% endfor %}
+          </tbody>
+        </table>
+        <div class="actions" style="margin-top: 24px;">
+          <a href="/downloads" class="btn primary">Download History</a>
+          <a href="/" class="btn link">Back to Advisor</a>
+        </div>
+      </section>
+    </div>
+  </body>
+  </html>

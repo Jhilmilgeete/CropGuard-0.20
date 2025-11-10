@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Smart Crop Recommendations</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <div class="brand">
+          <img src="/static/images/logo.svg" alt="logo" style="width: 48px; height: 48px;">
+          <div>
+            <h1>Smart Crop Advisor</h1>
+            <p class="lead">AI-powered recommendations for optimal farming</p>
+          </div>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-left">
+          <h2>Find Your Ideal Crop</h2>
+          <p class="small-muted">Enter your soil properties and environmental conditions to get personalized crop recommendations backed by data.</p>
+          <div style="margin-top:24px">
+            <form id="predictForm" action="/predict" method="post">
+
+              <div style="margin-bottom:10px">
+                <label><input type="checkbox" id="use_manual" name="use_manual" onchange="toggleManualInputs()" checked> Use manual feature input</label>
+              </div>
+
+              <div id="cityWeatherInputs">
+              </div>
+
+
+              <div id="manualInputs" style="display:none;margin-top:10px">
+                <div class="row">
+                  <div class="col"><label for="N">N</label><input type="number" name="N" id="N" step="any" min="0" required></div>
+                  <div class="col"><label for="P">P</label><input type="number" name="P" id="P" step="any" min="0" required></div>
+                  <div class="col"><label for="K">K</label><input type="number" name="K" id="K" step="any" min="0" required></div>
+                </div>
+                <div class="row">
+                  <div class="col"><label for="temperature">Temperature</label><input type="number" name="temperature" id="temperature" step="any" required></div>
+                  <div class="col"><label for="humidity">Humidity</label><input type="number" name="humidity" id="humidity" step="any" required></div>
+                  <div class="col"><label for="ph">pH</label><input type="number" name="ph" id="ph" step="any" required></div>
+                  <div class="col"><label for="rainfall">Rainfall</label><input type="number" name="rainfall" id="rainfall" step="any" required></div>
+                </div>
+              </div>
+
+              <script>
+                function toggleManualInputs() {
+                  var manual = document.getElementById('use_manual').checked;
+                  document.getElementById('manualInputs').style.display = manual ? '' : 'none';
+                  document.getElementById('cityWeatherInputs').style.display = manual ? 'none' : '';
+                  // Set required attributes
+                  var manualFields = document.querySelectorAll('#manualInputs input');
+                  manualFields.forEach(function(f) { f.required = manual; });
+                  var cityFields = document.querySelectorAll('#cityWeatherInputs select');
+                  cityFields.forEach(function(f) { f.required = !manual; });
+                }
+                document.addEventListener('DOMContentLoaded', function(){
+                  // default to manual-only mode
+                  toggleManualInputs();
+                });
+              </script>
+
+              <div class="actions">
+                <button class="btn primary" type="submit">Get Recommendation</button>
+                <a class="btn link" href="/downloads">Downloads</a>
+                <a class="btn link" href="/history">History</a>
+              </div>
+            </form>
+          </div>
+        </div>
+        <div class="hero-right">
+          <div class="stat"><img src="/static/images/weather.svg" alt="weather"><div><strong>City weather</strong><div class="small-muted">Monthly predictions</div></div></div>
+          <div style="height:12px"></div>
+          <div class="stat"><img src="/static/images/crop.svg" alt="crop"><div><strong>Crop suggestions</strong><div class="small-muted">Explainable & downloadable</div></div></div>
+        </div>
+      </section>
+    </div>
+    <script src="/static/script.js"></script>
+  </body>
+  </html>

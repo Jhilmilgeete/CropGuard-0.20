@@ -1,0 +1,13 @@
+numpy
+streamlit
+tensorflow-cpu
+keras
+ml-dtypes
+protobuf
+tensorboard
+fastapi
+uvicorn
+python-multipart
+Pillow
+httpx
+python-dotenv

@@ -1,0 +1,51 @@
+{
+  "test_user": [
+    {
+      "timestamp": 1760250975.0020967,
+      "location": {
+        "city": "Mumbai"
+      },
+      "disease": "Tomato___Early_blight",
+      "crop_type": "Tomato",
+      "confidence": 0.85
+    }
+  ],
+  "demo_user": [
+    {
+      "timestamp": 1760903270.732,
+      "location": {
+        "city": ""
+      },
+      "disease": "Apple___Apple_scab",
+      "crop_type": "Apple",
+      "confidence": 0.52
+    },
+    {
+      "timestamp": 1760903317.739,
+      "location": {
+        "city": ""
+      },
+      "disease": "Apple___Black_rot",
+      "crop_type": "Apple",
+      "confidence": 1.0
+    },
+    {
+      "timestamp": 1760903319.819,
+      "location": {
+        "city": ""
+      },
+      "disease": "Apple___Black_rot",
+      "crop_type": "Apple",
+      "confidence": 1.0
+    },
+    {
+      "timestamp": 1760903320.235,
+      "location": {
+        "city": ""
+      },
+      "disease": "Apple___Black_rot",
+      "crop_type": "Apple",
+      "confidence": 1.0
+    }
+  ]
+}

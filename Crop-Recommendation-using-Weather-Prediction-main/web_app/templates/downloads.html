@@ -1,0 +1,29 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Downloads</title>
+    <link rel="stylesheet" href="/static/styles.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>Available Downloads</h1>
+      <div class="card">
+        <ul>
+          <li><a href="/downloads/all" class="btn primary">Download all predictions (CSV)</a></li>
+        </ul>
+        {% if files %}
+          <ul>
+            {% for label, path in files %}
+              <li><a href="/{{ path }}" download>{{ label }}</a></li>
+            {% endfor %}
+          </ul>
+        {% else %}
+          <p>No output files yet. Run a prediction first.</p>
+        {% endif %}
+        <p><a href="/">Back</a></p>
+      </div>
+    </div>
+  </body>
+</html>

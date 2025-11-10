@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Your Crop Recommendation</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+    <link rel="stylesheet" href="/static/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Your Results</h1>
+        <p class="lead">Based on your soil and environmental conditions</p>
+      </header>
+
+      <section class="card result-card">
+        <div class="result-left">
+          <h3>Analysis Details</h3>
+          <table class="feature-table">
+            <thead><tr><th>Factor</th><th>Value</th><th>Source</th></tr></thead>
+            <tbody>
+              {% for name, val in features.items() %}
+                <tr>
+                  <td>{{ name }}</td>
+                  <td>{{ '%.2f'|format(val) if val is not none and (val is number) else val }}</td>
+                  <td>{{ sources.get(name, 'manual') }}</td>
+                </tr>
+              {% endfor %}
+            </tbody>
+          </table>
+        </div>
+
+        <div class="result-right">
+          <h3>Recommended crop</h3>
+          <div style="text-align:center;margin-bottom:12px"><img src="/static/images/crop.svg" alt="crop" style="width:64px;height:64px"></div>
+          <div class="crop-box">{{ recommended_crop }}</div>
+          <a class="btn" href="/download/current">Download CSV</a>
+          <p><a href="/">Back</a></p>
+        </div>
+      </section>
+    </div>
+  </body>
+  <!-- Chart.js graph removed as requested -->
+  </html>

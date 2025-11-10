@@ -1,0 +1,686 @@
+{
+  "Apple___Apple_scab": {
+    "summary": "Fungal disease causing brown to olive-green spots on leaves and fruit; leads to defoliation and reduced fruit quality in humid spring conditions.",
+    "causal_agent": "Venturia inaequalis",
+    "prevention": [
+      "Plant resistant or tolerant apple cultivars with good scab resistance",
+      "Ensure good airflow by proper pruning and tree spacing (15-20 feet apart)",
+      "Remove fallen leaves and mummified fruit to reduce overwintering inoculum",
+      "Avoid prolonged leaf wetness by avoiding late evening irrigation",
+      "Apply preventive fungicide sprays during green tip to petal fall stages"
+    ],
+    "treatment": [
+      "Apply protectant fungicides (Mancozeb 2-2.5 g/L) before wet periods",
+      "Use systemic fungicides (Difenoconazole 0.5 ml/L) during infection periods",
+      "Rotate fungicide modes of action to reduce resistance development",
+      "Sanitation: remove and destroy infected leaves and fruit immediately",
+      "Apply copper-based fungicides during dormant season"
+    ]
+  },
+  "Apple___Black_rot": {
+    "summary": "Serious fungal disease causing leaf lesions with frog-eye patterns, fruit rot starting at calyx, and limb cankers that can kill branches.",
+    "causal_agent": "Botryosphaeria obtusa",
+    "prevention": [
+      "Prune out and destroy cankers during dormant season, cutting 15-20 cm below visible infection",
+      "Remove mummified fruits from tree and ground before spring",
+      "Avoid wounds on limbs through careful handling and proper pruning cuts",
+      "Maintain tree vigor through balanced nutrition and irrigation",
+      "Apply preventive fungicide program during wet seasons"
+    ],
+    "treatment": [
+      "Copper oxychloride 2 g/L every 10-14 days covering limbs and fruit",
+      "Mancozeb 75% WP 2-2.5 g/L every 7-10 days with 7-day PHI",
+      "Difenoconazole 25% EC 0.5 ml/L every 10-14 days (Score)",
+      "Neem oil 5 ml/L every 7-10 days, alternate with copper treatments",
+      "Potassium boost: Sulfate of Potash 10-15 kg/acre for fruit firmness"
+    ]
+  },
+  "Apple___Cedar_apple_rust": {
+    "summary": "Fungal disease requiring alternate host (juniper) causing yellow-orange leaf spots with red borders and fruit lesions.",
+    "causal_agent": "Gymnosporangium juniperi-virginianae",
+    "prevention": [
+      "Avoid planting apple trees near junipers or cedar trees",
+      "Remove orange gelatinous galls from nearby junipers in winter",
+      "Plant resistant apple varieties if cedar trees are nearby",
+      "Improve air circulation through proper pruning and spacing",
+      "Apply preventive sprays at pink-bloom-fruit set stages"
+    ],
+    "treatment": [
+      "Sulfur 2-3 g/L every 7-10 days preventively in spring",
+      "Difenoconazole 25% EC 0.5 ml/L every 10-14 days (Score)",
+      "Mancozeb 75% WP 2 g/L every 7-10 days with 7-day PHI",
+      "Copper 2 g/L every 10-14 days, alternate with sulfur",
+      "NPK 13:0:45 5 g/L every 10-14 days for foliage strengthening"
+    ]
+  },
+  "Apple___healthy": {
+    "summary": "Healthy apple plants showing uniform green leaves, clean fruit surface with no lesions, distortions, or disease symptoms.",
+    "causal_agent": "None",
+    "prevention": [
+      "Maintain proper sanitation by removing fallen leaves and debris",
+      "Ensure balanced nutrition through soil testing and appropriate fertilization",
+      "Practice regular pruning for air circulation and light penetration",
+      "Apply preventive sprays during high-risk weather conditions",
+      "Monitor regularly for early disease detection"
+    ],
+    "treatment": [
+      "Continue preventive maintenance program",
+      "Monitor weather conditions for disease pressure",
+      "Maintain balanced fertilization schedule",
+      "Keep records of healthy management practices",
+      "Implement integrated pest management (IPM) strategies"
+    ]
+  },
+  "Blueberry___healthy": {
+    "summary": "Healthy blueberry plants with glossy green leaves, proper fruit development, and no visible disease symptoms or nutritional deficiencies.",
+    "causal_agent": "None",
+    "prevention": [
+      "Maintain acidic soil pH between 4.5-5.5 for optimal health",
+      "Apply organic mulch to conserve moisture and suppress weeds",
+      "Ensure proper drainage to avoid waterlogging conditions",
+      "Practice regular pruning to maintain plant structure and airflow",
+      "Monitor soil moisture and irrigate during dry periods"
+    ],
+    "treatment": [
+      "Continue acidic soil management with sulfur amendments if needed",
+      "Maintain consistent mulching with pine needles or bark",
+      "Monitor and adjust irrigation to prevent water stress",
+      "Apply balanced blueberry fertilizer according to soil test",
+      "Continue preventive management practices"
+    ]
+  },
+  "Cherry___Powdery_mildew": {
+    "summary": "Fungal disease producing white powdery growth on upper leaf surfaces, causing leaf curling and reduced tree vigor in humid conditions.",
+    "causal_agent": "Podosphaera species",
+    "prevention": [
+      "Select resistant cherry varieties when establishing new plantings",
+      "Improve airflow through proper pruning and canopy management",
+      "Avoid excessive nitrogen fertilization which promotes susceptible growth",
+      "Space trees adequately to prevent dense canopy conditions",
+      "Apply preventive sprays during humid periods with dry leaf surfaces"
+    ],
+    "treatment": [
+      "Wettable sulfur 2-3 g/L every 7-10 days (avoid applications above 32°C)",
+      "Hexaconazole 5% EC 1 ml/L every 10-14 days (Contaf)",
+      "Tebuconazole 25% EC 0.5 ml/L every 10-14 days (Folicur)",
+      "Neem oil 5 ml/L every 7 days, alternate with sulfur",
+      "Potassium Silicate 2 ml/L for tissue strengthening"
+    ]
+  },
+  "Cherry___healthy": {
+    "summary": "Healthy cherry trees displaying vigorous growth, clean foliage, and proper fruit development without disease symptoms.",
+    "causal_agent": "None",
+    "prevention": [
+      "Maintain proper sanitation by removing diseased plant debris",
+      "Ensure balanced nutrition through regular soil testing and fertilization",
+      "Practice appropriate pruning during dormant season",
+      "Monitor for pest and disease pressure regularly",
+      "Implement water management to avoid stress conditions"
+    ],
+    "treatment": [
+      "Continue balanced nutrition program",
+      "Maintain sanitation practices",
+      "Monitor environmental conditions",
+      "Keep detailed records of management practices",
+      "Apply preventive treatments during high-risk periods"
+    ]
+  },
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "summary": "Fungal disease causing rectangular gray-tan lesions between leaf veins that can coalesce to cause leaf blight and yield reduction.",
+    "causal_agent": "Cercospora zeae-maydis",
+    "prevention": [
+      "Practice crop rotation away from corn for at least 2 years",
+      "Manage corn residue through tillage or decomposition enhancement",
+      "Increase row spacing to improve airflow and reduce humidity",
+      "Plant resistant or tolerant hybrid varieties",
+      "Time fungicide applications at tasseling if disease pressure is high"
+    ],
+    "treatment": [
+      "Azoxystrobin 23% SC 1 ml/L every 10-14 days (Amistar)",
+      "Propiconazole 25% EC 1 ml/L every 10-14 days (Tilt)",
+      "Neem oil 5 ml/L every 7-10 days with thorough coverage",
+      "Copper 2 g/L every 10 days as preventive treatment",
+      "Zinc-EDTA 0.5% foliar spray for stress balance"
+    ]
+  },
+  "Corn_(maize)___Common_rust": {
+    "summary": "Fungal disease producing cinnamon-brown powdery pustules on both leaf surfaces, leading to leaf yellowing and potential yield loss.",
+    "causal_agent": "Puccinia sorghi",
+    "prevention": [
+      "Plant resistant hybrid varieties with good rust resistance genes",
+      "Practice early sowing to escape peak inoculum pressure periods",
+      "Monitor fields regularly and apply fungicides if severe infection occurs",
+      "Improve air circulation through proper plant spacing",
+      "Remove alternate hosts (wild grasses) from field vicinity"
+    ],
+    "treatment": [
+      "Azoxystrobin 23% SC 1 ml/L every 10-14 days (Amistar)",
+      "Propiconazole 25% EC 1 ml/L every 10-14 days (Tilt)",
+      "Sulfur 2-3 g/L every 7-10 days as preventive treatment",
+      "Neem oil 5 ml/L every 7 days, alternate with other treatments",
+      "NPK 13:0:45 5 g/L every 10-14 days for leaf resilience"
+    ]
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "summary": "Fungal disease producing long cigar-shaped gray-green lesions that turn tan and can coalesce to cause significant leaf blight.",
+    "causal_agent": "Setosphaeria turcica (Exserohilum turcicum)",
+    "prevention": [
+      "Rotate crops away from corn and manage corn residue effectively",
+      "Plant resistant hybrid varieties with Ht genes for resistance",
+      "Maintain adequate plant spacing for air circulation",
+      "Apply fungicides at tasseling stage if risk is high",
+      "Monitor lower leaves first as disease typically starts there"
+    ],
+    "treatment": [
+      "Azoxystrobin 23% SC 1 ml/L every 10-14 days (Amistar)",
+      "Propiconazole 25% EC 1 ml/L every 10-14 days (Tilt)",
+      "Neem oil 5 ml/L every 7-10 days with good coverage",
+      "Copper 2 g/L every 10-14 days as preventive",
+      "Manganese chelate 0.3-0.5% for defense enzyme activation"
+    ]
+  },
+  "Corn_(maize)___healthy": {
+    "summary": "Healthy corn plants with uniform green foliage, proper plant structure, and no visible disease lesions or nutritional deficiencies.",
+    "causal_agent": "None",
+    "prevention": [
+      "Maintain balanced NPK fertilization according to soil test recommendations",
+      "Ensure proper plant spacing for optimal growth and air circulation",
+      "Practice regular field monitoring for early problem detection",
+      "Implement integrated pest management strategies",
+      "Maintain proper soil drainage and irrigation management"
+    ],
+    "treatment": [
+      "Continue balanced nutrition program",
+      "Monitor for pest and disease pressure",
+      "Maintain optimal growing conditions",
+      "Keep detailed field records",
+      "Apply preventive measures during high-risk periods"
+    ]
+  },
+  "Grape___Black_rot": {
+    "summary": "Serious fungal disease causing brown leaf lesions with black fruiting bodies, fruit rot with characteristic mummy formation, affecting yield quality.",
+    "causal_agent": "Guignardia bidwellii",
+    "prevention": [
+      "Remove mummified berries and infected clusters before bud break",
+      "Practice canopy thinning to improve air circulation and reduce humidity",
+      "Implement sanitation by removing infected plant debris",
+      "Apply preventive fungicides from 5-6 leaf stage through fruit set",
+      "Maintain proper vine spacing and training systems"
+    ],
+    "treatment": [
+      "Mancozeb 75% WP 2 g/L every 7 days from pre-bloom to fruit set",
+      "Difenoconazole 25% EC 0.5 ml/L every 10-14 days (Score)",
+      "Copper hydroxide 1.5 g/L every 7-10 days early season",
+      "Neem oil 5 ml/L every 7 days, alternate with copper",
+      "Calcium nitrate 3 g/L for berry skin strength"
+    ]
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "summary": "Complex trunk disease causing tiger-stripe leaf patterns, berry spotting, sudden vine decline, and characteristic wood streaking symptoms.",
+    "causal_agent": "Fungal complex: Phaeoacremonium spp., Phaeomoniella chlamydospora",
+    "prevention": [
+      "Use certified disease-free planting material from reputable nurseries",
+      "Prune during dry weather conditions and protect wounds immediately",
+      "Remove severely affected vines to prevent spread to healthy plants",
+      "Practice sanitation by proper disposal of removed infected wood",
+      "Avoid mechanical injuries to trunk and major branches"
+    ],
+    "treatment": [
+      "Apply Trichoderma species wound paint at pruning for biocontrol",
+      "Use copper-based wound protectants to seal pruning cuts",
+      "Apply tebuconazole-based wound sealants according to label",
+      "Sulfate of Potash 10-15 kg/acre for stress mitigation",
+      "B-complex nutrients (Zinc+Boron) 0.5% for general vigor"
+    ]
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "summary": "Fungal disease producing angular to irregular brown lesions on leaves, potentially causing defoliation with minor fruit impact.",
+    "causal_agent": "Pseudocercospora vitis (Isariopsis clavispora)",
+    "prevention": [
+      "Practice canopy thinning to reduce humidity and improve air circulation",
+      "Remove infected leaves during severe infections to reduce inoculum",
+      "Maintain open canopy structure through proper pruning and training",
+      "Implement sanitation practices by removing fallen infected leaves",
+      "Apply preventive sprays during wet weather periods"
+    ],
+    "treatment": [
+      "Chlorothalonil 75% WP 2 g/L every 7-10 days (Kavach)",
+      "Difenoconazole 25% EC 0.5 ml/L every 10-14 days (Score)",
+      "Copper 2 g/L every 10-14 days as preventive treatment",
+      "Neem oil 5 ml/L every 7-10 days, alternate with copper",
+      "Magnesium sulfate 1-2 g/L for photosynthetic balance"
+    ]
+  },
+  "Grape___healthy": {
+    "summary": "Healthy grape vines showing vigorous foliage, proper cluster development, and absence of disease symptoms or physiological disorders.",
+    "causal_agent": "None",
+    "prevention": [
+      "Maintain open canopy structure through proper pruning and training",
+      "Implement integrated pest management (IPM) practices",
+      "Practice regular vineyard sanitation and debris removal",
+      "Monitor soil nutrition and adjust fertilization accordingly",
+      "Ensure proper irrigation management avoiding water stress"
+    ],
+    "treatment": [
+      "Continue balanced nutrition and irrigation program",
+      "Maintain canopy management practices",
+      "Monitor for pest and disease pressure",
+      "Keep detailed vineyard records",
+      "Apply preventive treatments during high-risk periods"
+    ]
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "summary": "Devastating bacterial disease causing mottled leaves, lopsided bitter fruits, twig dieback, and eventual tree death transmitted by psyllids.",
+    "causal_agent": "Candidatus Liberibacter species (transmitted by Asian citrus psyllid)",
+    "prevention": [
+      "Plant only certified HLB-free citrus saplings from reputable nurseries",
+      "Implement continuous vector monitoring and control programs",
+      "Remove and destroy infected trees immediately to reduce inoculum source",
+      "Practice area-wide psyllid management with neighboring growers",
+      "Avoid transporting plant material from infected areas"
+    ],
+    "treatment": [
+      "Apply neem oil 5 ml/L every 7-10 days for vector suppression",
+      "Use horticultural oil 10 ml/L every 10-14 days on young growth",
+      "Implement systemic insecticides (Imidacloprid, Thiamethoxam) per label",
+      "Apply Sulfate of Potash 10-15 kg/acre to support stressed trees",
+      "Citrus micronutrient mix (Zn, Mn, B) to mitigate deficiency symptoms"
+    ]
+  },
+  "Peach___Bacterial_spot": {
+    "summary": "Bacterial disease causing angular leaf spots with shot-hole appearance and fruit lesions with cracking, spread by wind-driven rain.",
+    "causal_agent": "Xanthomonas arboricola pv. pruni",
+    "prevention": [
+      "Plant resistant peach varieties when establishing new orchards",
+      "Avoid overhead irrigation to minimize leaf wetness periods",
+      "Remove heavily infected leaves and fruit to reduce bacterial inoculum",
+      "Practice sanitation and improve air circulation through pruning",
+      "Avoid working in orchards when foliage is wet"
+    ],
+    "treatment": [
+      "Copper oxychloride 2 g/L every 7-10 days pre-bloom (Kocide)",
+      "Fixed copper 2 g/L every 7-10 days early season with phytotoxicity caution",
+      "Streptocycline 25-40 ppm as per local regulations where permitted",
+      "Neem oil 5 ml/L every 7 days for coverage and vector suppression",
+      "Calcium nitrate 3 g/L for wound healing and skin integrity"
+    ]
+  },
+  "Peach___healthy": {
+    "summary": "Healthy peach trees with uniform clean leaves and fruit, proper tree structure, and absence of disease or pest damage.",
+    "causal_agent": "None",
+    "prevention": [
+      "Maintain proper sanitation by removing diseased plant debris",
+      "Ensure balanced fertigation according to tree nutritional needs",
+      "Practice regular monitoring for early detection of problems",
+      "Implement proper pruning during dormant season",
+      "Maintain optimal soil drainage and irrigation management"
+    ],
+    "treatment": [
+      "Continue balanced nutrition program",
+      "Maintain sanitation practices",
+      "Monitor environmental conditions",
+      "Apply preventive treatments during high-risk weather",
+      "Keep detailed orchard management records"
+    ]
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "summary": "Bacterial disease causing water-soaked leaf spots, shot-holes, and fruit lesions with sunken scabs, reducing marketable yield quality.",
+    "causal_agent": "Xanthomonas species",
+    "prevention": [
+      "Use certified disease-free seed and transplants from reputable sources",
+      "Plant resistant bell pepper varieties when available",
+      "Avoid overhead irrigation and working with wet plants",
+      "Implement field sanitation and crop rotation practices",
+      "Treat seeds with appropriate bactericides before planting"
+    ],
+    "treatment": [
+      "Copper oxychloride/hydroxide 2 g/L every 7-10 days (Kocide, Hydrocop)",
+      "Copper 2 g/L every 7-10 days for early protection",
+      "Streptocycline 25-40 ppm per local regulations where permitted",
+      "Neem oil 5 ml/L every 7 days, alternate with copper",
+      "Calcium+Boron micronutrient mix for tissue tolerance"
+    ]
+  },
+  "Pepper,_bell___healthy": {
+    "summary": "Healthy bell pepper plants showing vigorous growth, clean foliage, and proper fruit development without disease symptoms.",
+    "causal_agent": "None",
+    "prevention": [
+      "Implement integrated pest management (IPM) strategies",
+      "Maintain field sanitation by removing plant debris",
+      "Practice crop rotation to break disease cycles",
+      "Monitor plants regularly for early problem detection",
+      "Ensure proper nutrition and irrigation management"
+    ],
+    "treatment": [
+      "Continue IPM and sanitation practices",
+      "Maintain optimal growing conditions",
+      "Monitor for pest and disease pressure",
+      "Apply preventive treatments during high-risk periods",
+      "Keep detailed production records"
+    ]
+  },
+  "Potato___Early_blight": {
+    "summary": "Fungal disease causing concentric ring spots on older leaves with brown stem lesions, accelerated by plant stress and nitrogen deficiency.",
+    "causal_agent": "Alternaria solani",
+    "prevention": [
+      "Practice crop rotation away from solanaceous crops for 3-4 years",
+      "Manage crop residue through proper decomposition or removal",
+      "Optimize nitrogen and potassium nutrition to reduce plant stress",
+      "Remove infected foliage at base of plant during cultivation",
+      "Apply preventive sprays under disease-favorable conditions"
+    ],
+    "treatment": [
+      "Mancozeb 75% WP 2-2.5 g/L every 7-10 days with 7-day PHI",
+      "Chlorothalonil 75% WP 2 g/L every 7-10 days (Kavach)",
+      "Neem oil 5 ml/L every 7 days as supplemental treatment",
+      "Copper 2 g/L every 7-10 days as preventive",
+      "Sulfate of Potash 10-15 kg/acre + Magnesium-Zinc mix for stress reduction"
+    ]
+  },
+  "Potato___Late_blight": {
+    "summary": "Devastating oomycete disease causing rapid plant collapse, water-soaked lesions with white growth, and tuber rot in cool humid conditions.",
+    "causal_agent": "Phytophthora infestans",
+    "prevention": [
+      "Use certified disease-free seed potatoes from reputable sources",
+      "Maintain proper ridge height and plant spacing for air circulation",
+      "Remove cull piles and volunteer potatoes that can harbor inoculum",
+      "Monitor weather alerts and apply preventive fungicides accordingly",
+      "Switch to drip irrigation and avoid overhead watering"
+    ],
+    "treatment": [
+      "Cymoxanil 8% + Mancozeb 64% WP 2-2.5 g/L every 7-10 days",
+      "Fluopicolide + Propamocarb SC as per label every 10-15 days (Infinito)",
+      "Bordeaux mixture 1% every 7-10 days preventively with fresh preparation",
+      "Neem oil 5 ml/L every 7 days as supplemental treatment",
+      "NPK 13:0:45 5 g/L + Calcium nitrate 3 g/L for immunity support"
+    ]
+  },
+  "Potato___healthy": {
+    "summary": "Healthy potato plants with vigorous canopy, uniform green foliage, and proper tuber development without disease lesions.",
+    "causal_agent": "None",
+    "prevention": [
+      "Focus on seed health through certified disease-free planting material",
+      "Implement integrated pest management (IPM) strategies",
+      "Practice proper crop rotation and residue management",
+      "Monitor soil and plant nutrition regularly",
+      "Maintain optimal soil drainage and irrigation practices"
+    ],
+    "treatment": [
+      "Continue seed health and IPM practices",
+      "Maintain balanced nutrition program",
+      "Monitor environmental conditions for disease pressure",
+      "Apply preventive treatments during high-risk periods",
+      "Keep detailed field management records"
+    ]
+  },
+  "Raspberry___healthy": {
+    "summary": "Healthy raspberry canes with vigorous growth, clean leaves, and proper fruit development without disease or pest damage.",
+    "causal_agent": "None",
+    "prevention": [
+      "Maintain proper sanitation by removing old canes and debris",
+      "Ensure adequate air circulation through proper cane spacing and pruning",
+      "Practice regular monitoring for early detection of problems",
+      "Implement balanced nutrition and irrigation management",
+      "Remove weeds that may harbor pests and diseases"
+    ],
+    "treatment": [
+      "Continue sanitation and airflow management",
+      "Maintain balanced nutrition program",
+      "Monitor for pest and disease pressure",
+      "Apply preventive treatments as needed",
+      "Keep detailed management records"
+    ]
+  },
+  "Soybean___healthy": {
+    "summary": "Healthy soybean plants displaying uniform green canopy, proper pod development, and absence of disease symptoms or pest damage.",
+    "causal_agent": "None",
+    "prevention": [
+      "Implement integrated pest management (IPM) strategies",
+      "Practice crop rotation to maintain soil health and break disease cycles",
+      "Monitor fields regularly for early problem detection",
+      "Maintain proper plant population and row spacing",
+      "Ensure adequate soil drainage and fertility management"
+    ],
+    "treatment": [
+      "Continue IPM practices",
+      "Maintain optimal growing conditions",
+      "Monitor for pest and disease pressure",
+      "Apply preventive measures during high-risk periods",
+      "Keep detailed field records"
+    ]
+  },
+  "Squash___Powdery_mildew": {
+    "summary": "Fungal disease producing white powdery growth on leaves and stems, causing yellowing and premature plant senescence in warm humid conditions.",
+    "causal_agent": "Podosphaera xanthii, Erysiphe cichoracearum",
+    "prevention": [
+      "Plant resistant squash varieties when available",
+      "Improve air circulation by removing lower leaves and proper plant spacing",
+      "Avoid overhead irrigation and water plants at soil level",
+      "Monitor environmental conditions and apply preventive sprays accordingly",
+      "Remove heavily infected plant debris to reduce inoculum"
+    ],
+    "treatment": [
+      "Wettable sulfur 2-3 g/L every 7 days with heat caution above 30°C",
+      "Potassium bicarbonate 5 g/L every 7 days for curative-suppressive action",
+      "Hexaconazole 5% EC 1 ml/L every 10-14 days (Contaf)",
+      "Tebuconazole 25% EC 0.5 ml/L every 10-14 days (Folicur)",
+      "Potassium silicate 2 ml/L for leaf defense enhancement"
+    ]
+  },
+  "Strawberry___Leaf_scorch": {
+    "summary": "Fungal disease causing numerous small purple spots that coalesce into necrotic areas with reddish-purple margins on strawberry leaves.",
+    "causal_agent": "Diplocarpon earlianum",
+    "prevention": [
+      "Remove infected leaves during regular maintenance to reduce inoculum",
+      "Avoid overhead irrigation and use drip irrigation systems",
+      "Maintain proper plant spacing for air circulation",
+      "Apply mulch to reduce splash dispersal of spores",
+      "Remove plant debris at end of growing season"
+    ],
+    "treatment": [
+      "Chlorothalonil 75% WP 2 g/L every 7-10 days (Kavach)",
+      "Difenoconazole 25% EC 0.5 ml/L every 10-14 days (Score)",
+      "Copper 2 g/L every 7-10 days as preventive treatment",
+      "Neem oil 5 ml/L every 7 days, alternate with copper",
+      "NPK 13:0:45 5 g/L + Calcium-Boron mix for leaf strength"
+    ]
+  },
+  "Strawberry___healthy": {
+    "summary": "Healthy strawberry plants with clean trifoliate leaves, vigorous growth, and proper berry development without disease symptoms.",
+    "causal_agent": "None",
+    "prevention": [
+      "Apply organic mulch to suppress weeds and conserve moisture",
+      "Use drip irrigation to avoid wetting foliage",
+      "Practice regular sanitation by removing old leaves and debris",
+      "Monitor plants regularly for early problem detection",
+      "Maintain proper plant nutrition and soil health"
+    ],
+    "treatment": [
+      "Continue mulching and drip irrigation practices",
+      "Maintain sanitation protocols",
+      "Monitor for pest and disease pressure",
+      "Apply balanced nutrition program",
+      "Keep detailed production records"
+    ]
+  },
+  "Tomato___Bacterial_spot": {
+    "summary": "Bacterial disease causing small water-soaked leaf spots with yellow halos and fruit pimples/scabs, spread by splash and handling.",
+    "causal_agent": "Xanthomonas species",
+    "prevention": [
+      "Use certified disease-free seed and transplants",
+      "Avoid field work when plants are wet to prevent spread",
+      "Remove heavily infected leaves to reduce bacterial inoculum",
+      "Practice crop rotation away from solanaceous crops",
+      "Implement drip irrigation to avoid leaf wetness"
+    ],
+    "treatment": [
+      "Copper oxychloride/hydroxide 2 g/L every 7-10 days (Kocide/Hydrocop)",
+      "Copper 2 g/L every 7-10 days preventively with phytotoxicity caution",
+      "Streptocycline 25-40 ppm per local regulations where permitted",
+      "Neem oil 5 ml/L every 7 days, alternate with copper",
+      "NPK 13:0:45 5 g/L + Calcium-Boron mix for fruit quality"
+    ]
+  },
+  "Tomato___Early_blight": {
+    "summary": "Fungal disease causing concentric ring lesions on older leaves with yellowing, defoliation, and stem/fruit shoulder lesions.",
+    "causal_agent": "Alternaria solani",
+    "prevention": [
+      "Remove lower infected leaves to reduce inoculum source",
+      "Balance nitrogen and potassium nutrition to reduce plant stress",
+      "Practice crop rotation away from solanaceous crops",
+      "Manage crop residue through proper decomposition",
+      "Apply preventive sprays during warm humid-dry cycles"
+    ],
+    "treatment": [
+      "Mancozeb 75% WP 2-2.5 g/L every 7-10 days with 7-day PHI",
+      "Chlorothalonil 75% WP 2 g/L every 7-10 days (Kavach)",
+      "Neem oil 5 ml/L every 7-10 days with thorough coverage",
+      "Copper 2 g/L every 7-10 days as preventive",
+      "NPK 13:0:45 5 g/L + Magnesium-Zinc mix for tissue strength"
+    ]
+  },
+  "Tomato___Late_blight": {
+    "summary": "Devastating oomycete disease causing water-soaked lesions with white fungal growth, rapid wilting, and brown stem/fruit lesions.",
+    "causal_agent": "Phytophthora infestans",
+    "prevention": [
+      "Remove and destroy infected plants immediately",
+      "Switch to drip irrigation and avoid overhead watering",
+      "Improve airflow through proper spacing and pruning",
+      "Avoid field work when plants are wet",
+      "Monitor weather alerts for disease-favorable conditions"
+    ],
+    "treatment": [
+      "Mancozeb 75% WP 2-2.5 g/L every 7-10 days",
+      "Chlorothalonil 75% WP 2 g/L every 7 days",
+      "Neem oil 5 ml/L every 7 days with thorough leaf coverage",
+      "Bordeaux mixture 1% every 10 days preventively with fresh preparation",
+      "Potassium Sulfate 10-15 kg/acre + Wood Ash 20-25 kg/acre for recovery"
+    ]
+  },
+  "Tomato___Leaf_Mold": {
+    "summary": "Fungal disease thriving in high humidity conditions (>85%) causing yellowing and moldy growth on leaf undersides in greenhouse conditions.",
+    "causal_agent": "Passalora fulva (Fulvia fulva)",
+    "prevention": [
+      "Improve ventilation and reduce humidity in greenhouse structures",
+      "Maintain proper plant spacing to improve air circulation",
+      "Avoid overhead irrigation and use drip irrigation systems",
+      "Practice sanitation by removing infected plant debris",
+      "Monitor humidity levels and implement control measures"
+    ],
+    "treatment": [
+      "Improve ventilation to reduce humidity below 85%",
+      "Apply preventive fungicides during humid periods",
+      "Remove infected leaves to reduce inoculum",
+      "Use fans or ventilation systems in protected cultivation",
+      "Potassium silicate 2 ml/L for stress reduction"
+    ]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "summary": "Fungal disease producing numerous small circular brown spots with dark margins and light centers, starting on lower leaves.",
+    "causal_agent": "Septoria lycopersici",
+    "prevention": [
+      "Remove lower infected leaves to reduce splash dispersal",
+      "Apply mulch to reduce splash from soil to lower leaves",
+      "Practice drip irrigation to avoid wetting foliage",
+      "Maintain proper plant spacing for air circulation",
+      "Remove crop debris at end of season"
+    ],
+    "treatment": [
+      "Mancozeb 75% WP 2-2.5 g/L every 7-10 days with 7-day PHI",
+      "Chlorothalonil 75% WP 2 g/L every 7-10 days (Kavach)",
+      "Copper 2 g/L every 7-10 days as preventive",
+      "Neem oil 5 ml/L every 7 days, alternate with copper",
+      "NPK 13:0:45 5 g/L + Zinc-Boron mix for leaf defense"
+    ]
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "summary": "Mite pest causing stippling, yellowing, bronzing, and webbing on leaves under hot, dry conditions with rapid reproduction.",
+    "causal_agent": "Tetranychus urticae",
+    "prevention": [
+      "Reduce dust in fields through mulching and proper irrigation",
+      "Maintain adequate soil moisture to avoid plant stress",
+      "Encourage natural predators through habitat conservation",
+      "Avoid overuse of broad-spectrum pyrethroids that kill beneficials",
+      "Monitor plants regularly, especially during hot, dry weather"
+    ],
+    "treatment": [
+      "Water spray to knock off mites and increase humidity slightly",
+      "Neem oil 5 ml/L every 5-7 days with good coverage of undersides",
+      "Horticultural soap 10 ml/L every 5-7 days for contact action",
+      "Acaricides (Abamectin, Spiromesifen) as per label when threshold exceeded",
+      "Potassium silicate 2 ml/L for leaf tolerance and stress mitigation"
+    ]
+  },
+  "Tomato___Target_Spot": {
+    "summary": "Fungal disease producing circular spots with concentric rings (target-like) and yellow halos, causing defoliation in severe cases.",
+    "causal_agent": "Corynespora cassiicola",
+    "prevention": [
+      "Remove lower infected leaves to reduce inoculum source",
+      "Improve air circulation through proper plant spacing and pruning",
+      "Practice crop rotation away from susceptible hosts",
+      "Apply mulch to reduce splash dispersal of spores",
+      "Monitor and remove infected plant debris"
+    ],
+    "treatment": [
+      "Chlorothalonil 75% WP 2 g/L every 7-10 days (Kavach)",
+      "Azoxystrobin 23% SC 1 ml/L every 10-14 days (Amistar)",
+      "Copper 2 g/L every 7-10 days as preventive",
+      "Neem oil 5 ml/L every 7 days, alternate with other treatments",
+      "NPK 13:0:45 5 g/L + Manganese-Zinc mix for defense enzymes"
+    ]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "summary": "Viral disease causing upward leaf curling, yellowing, stunted plants, and reduced fruit set, transmitted by whiteflies.",
+    "causal_agent": "Tomato Yellow Leaf Curl Virus (TYLCV) transmitted by Bemisia tabaci",
+    "prevention": [
+      "Rogue severely infected plants immediately to reduce virus source",
+      "Control whiteflies using yellow sticky traps and IPM strategies",
+      "Plant resistant or tolerant tomato varieties when available",
+      "Use insect-proof nets in nurseries and early field stages",
+      "Avoid planting near infected crops or areas with high whitefly pressure"
+    ],
+    "treatment": [
+      "Remove severely infected plants to reduce virus reservoir",
+      "Neem oil 5 ml/L every 5-7 days for whitefly vector suppression",
+      "Horticultural oil 10 ml/L every 7-10 days coating leaf undersides",
+      "Systemic insecticides (Imidacloprid, Thiamethoxam, Flonicamid) per label",
+      "NPK 13:0:45 5 g/L + micronutrients for stress tolerance"
+    ]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "summary": "Viral disease causing mosaic mottling, leaf distortion, shoestring leaves, and reduced fruit size/quality, spread mechanically.",
+    "causal_agent": "Tomato Mosaic Virus (TMV)",
+    "prevention": [
+      "Remove symptomatic plants immediately to prevent spread",
+      "Disinfect tools and hands regularly with 10% bleach solution",
+      "Use disease-free seed and resistant/tolerant varieties",
+      "Practice strict sanitation including glove use during handling",
+      "Avoid tobacco use around tomato plants as TMV can persist"
+    ],
+    "treatment": [
+      "Focus on sanitation as primary control since no virucide exists",
+      "Remove infected plants and disinfect tools immediately",
+      "Hygiene protocols with neem oil for any vector suppression",
+      "NPK 13:0:45 5 g/L for stress coping in remaining plants",
+      "Iron-Zinc chelates per label for green-up support"
+    ]
+  },
+  "Tomato___healthy": {
+    "summary": "Healthy tomato plants with vigorous green canopy, clean stems and fruits, proper growth, and absence of disease symptoms.",
+    "causal_agent": "None",
+    "prevention": [
+      "Implement integrated pest management (IPM) strategies",
+      "Maintain proper sanitation by removing plant debris",
+      "Practice balanced fertigation according to growth stages",
+      "Monitor plants regularly for early problem detection",
+      "Ensure proper plant spacing and support systems"
+    ],
+    "treatment": [
+      "Continue IPM and sanitation practices",
+      "Maintain balanced fertigation program",
+      "Monitor environmental conditions for disease pressure",
+      "Apply preventive treatments during high-risk periods",
+      "Keep detailed production records for optimization"
+    ]
+  }
+}

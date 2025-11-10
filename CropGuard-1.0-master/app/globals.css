@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-dark-green: #1a4731;
+  --secondary-brown: #92400e;
+  --text-light: #fafaf9;
+}
+
+@layer base {
+  body {
+    @apply antialiased;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-emerald-800 hover:bg-emerald-700 text-stone-50 px-4 py-2 rounded-md transition-colors;
+  }
+  
+  .card {
+    @apply bg-emerald-800/50 backdrop-blur-sm border border-amber-800/30 rounded-lg p-6;
+  }
+}

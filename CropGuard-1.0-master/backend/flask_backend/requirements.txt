@@ -1,0 +1,6 @@
+# Flask dependencies
+Flask
+Flask-Cors
+Flask-SQLAlchemy
+Werkzeug
+Flask-Login

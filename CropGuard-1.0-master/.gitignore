@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+.python-version
+
+# Local project env
+crop_env/
+.env
+.env.*
+*.env
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Data and large artifacts
+*.h5
+*.keras
+*.pb
+*.onnx
+*.pt
+*.pth
+*.ckpt*
+*.tflite
+*.joblib
+*.pickle
+*.pkl
+plantvillage dataset/
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+
+# Logs
+logs/
+*.log
+
+# OS/filesystem
+.DS_Store
+Thumbs.db
+
+# Node/Frontend
+node_modules/
+dist/
+build/
+.next/
+coverage/
+
+# Images/cache
+*.cache/
+__cache__/
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+
+# Test/run caches
+pytest_cache/
