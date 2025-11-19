@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: my-app
+    env: python  # 👈 This tells Render it's a Python app
+    pythonVersion: 3.12.3  # 👈 Use Python 3.12 for best compatibility
+    buildCommand: pip install -r requirements.txt
+    startCommand: python app.py  # or your actual start command
+    envVars:
+      - key: ENV
+        value: production

@@ -79,7 +79,6 @@ export default function CropRecommendationPage() {
     } finally {
       setIsLoading(false)
     }
-  }
   };
 
   const downloadCSV = () => {
